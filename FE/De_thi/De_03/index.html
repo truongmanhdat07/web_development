@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- khai bao ngon ngu trang web -->
+<head>
+    <meta charset="UTF-8">      <!-- khai bao bang ky tu -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- ho tro responsive tren dien thoai -->
+    <meta name="description" content="TechStore - Cửa hàng thiết bị công nghệ chính hãng: Laptop, tai nghe chống ồn, đồng hồ thông minh và máy ảnh."> <!-- tom tat noi dung web -->
+    <meta name="keywords" content="TechStore, laptop, headphones, smartwatch, camera, thiet bi cong nghe"> <!-- ho tro tra cuu web -->
+    <title>TechStore - Thiết bị công nghệ chính hãng</title>        <!-- tieu de web -->
+    <link rel="stylesheet" href="style.css">            <!-- link css -->
+</head>
+<body>
+    <!-- begin header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <p>TECHSTORE</p>
+            </div>
+
+            <div class="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- end header -->
+
+    <main>
+        <section class="description">
+            <article class="item">
+                <img src="./image/anh4.jpg" alt="Pro Laptop 14 inch">
+                <h2 class="item-title">Pro Laptop 14"</h2>
+                <p class="item-desc">High performance for work and creative tasks</p>
+                <div class="item-footer">
+                    <span class="price">$1,299.00</span>
+                    <a href="#" class="btn-detail">View Details</a>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="./image/anh4.jpg" alt="Wireless ANC Headphones">
+                <h2 class="item-title">Wireless ANC Headphones</h2>
+                <p class="item-desc">Immersive sound with active noise cancellation</p>
+                <div class="item-footer">
+                    <span class="price">$199.00</span>
+                    <a href="#" class="btn-detail">View Details</a>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="./image/anh4.jpg" alt="Sport Smartwatch v5">
+                <h2 class="item-title">Sport Smartwatch v5</h2>
+                <p class="item-desc">Fitness tracking, GPS, and heart rate monitor</p>
+                <div class="item-footer">
+                    <span class="price">$249.00</span>
+                    <a href="#" class="btn-detail">View Details</a>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="./image/anh4.jpg" alt="Mirrorless Vlog Camera">
+                <h2 class="item-title">Mirrorless Vlog Camera</h2>
+                <p class="item-desc">4K ultra-HD video with compact zoom lens</p>
+                <div class="item-footer">
+                    <span class="price">$899.00</span>
+                    <a href="#" class="btn-detail">View Details</a>
+                </div>
+            </article>
+        </section>
+
+        <aside class="feedback">
+            <h2 class="feedback-title">Comment</h2>
+            <form id="commentForm" action="" novalidate>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" placeholder="Enter your email...">
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Comment</label>
+                    <textarea id="comment" name="comment" rows="5" placeholder="Write your comment here..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="rating">Rating</label>
+                    <input type="text" id="rating" name="rating" placeholder="Rating (1 - 5)">
+                </div>
+
+                <button type="submit" class="btn-send">Send</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 TechStore. All rights reserved. | Web Design Practice Exam</p>
+    </footer>
+
+    <script src="script.js"></script>   <!-- link javacript -->
+</body>
+</html>

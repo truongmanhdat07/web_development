@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================= HEADER (Flex + Wrap) ================= */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background-color: #040128;
+  color: white;
+  padding: 16px 5%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav-item {
+  list-style: none;
+}
+
+.nav-link {
+  display: block;
+  text-decoration: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: #d46600;
+  color: #ffffff;
+}
+
+/* ================= MAIN (Flex + min-width) ================= */
+main {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 24px 5%;
+  align-items: flex-start;
+}
+
+/* Cột trái: 4 sản phẩm (tự rớt xuống dưới nếu nhỏ hơn 480px) */
+.description {
+  flex: 2 1 480px;
+  min-width: 240px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Mỗi thẻ sản phẩm: 2 cột trên desktop, tự thành 1 cột nếu hẹp hơn 240px */
+.item {
+  flex: 1 1 240px;
+  min-width: 220px;
+  border: 1px solid #d1d5db;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.item-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.item-desc {
+  margin: 8px 0 12px;
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.item-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.price {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.btn-detail {
+  background-color: #002fff;
+  color: white;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-detail:hover {
+  background-color: #0022cc;
+}
+
+/* Cột phải: Form Comment (tự nhảy xuống dưới khi hết chỗ) */
+.feedback {
+  flex: 1 1 300px;
+  min-width: 240px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.feedback-title {
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.btn-send {
+  width: 100%;
+  padding: 12px;
+  background-color: #002fff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-send:hover {
+  background-color: #0022cc;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #040128;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 14px;
+}

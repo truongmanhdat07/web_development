@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: #15005a;
+  align-items: center;
+}
+
+.Logo img {
+  width: 45px;
+  height: auto;
+  margin: 15px;
+  margin-left: 100px;
+}
+
+.navbar-nav {
+  display: flex;
+  margin-right: 60px;
+}
+
+.nav-item {
+  list-style: none;
+  display: flex;
+  margin: 15px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+
+/* Bố cục tổng thể thẻ main */
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* Giữ 2 cột không bị kéo giãn chiều cao bằng nhau */
+  gap: 30px; /* Khoảng cách giữa 2 cột */
+  padding: 40px 100px; /* Căn lề trái/phải thẳng hàng với Logo (100px) */
+  background-color: #f0f3f8;
+  min-height: 80vh;
+}
+
+/* Cột trái: Bài review (chiếm ~68% chiều rộng) */
+.desciption {
+  flex: 2;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden; /* Bo góc luôn cả phần ảnh phía trên */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.keyboard img {
+  width: 100%; /* Ảnh co giãn vừa khít khung cột trái */
+  height: auto;
+  display: block;
+}
+
+.review {
+  padding: 25px;
+}
+
+.review h2 {
+  margin-bottom: 12px;
+}
+
+.review p {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Cột phải: Form comment (chiếm ~32% chiều rộng) */
+.comment {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comment h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* Căn các label và input xếp chồng dọc thẳng hàng */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block; /* Ép nhãn xuống dòng riêng trên ô input */
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%; /* Kéo dài ô input hết chiều rộng khung */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Làm ô Comment cao lên giống ô textarea trong mẫu */
+#comment {
+  height: 100px;
+}
+
+#btnSubmit {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#btnSubmit:hover {
+  background-color: #1d4ed8;
+}
+
+footer {
+  background-color: #15005a;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
